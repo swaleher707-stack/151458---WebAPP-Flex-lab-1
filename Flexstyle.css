@@ -1,0 +1,70 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 40px 20px;
+}
+
+
+.timetable-container {
+    display: flex;                      /* 1. Parent Property */
+    flex-flow: row nowrap;              /* 2. Parent Property */
+    justify-content: space-between;     /* 3. Parent Property */
+    
+    width: 100%;
+    border: 2px solid #000000;
+}
+
+.timetable-column {
+    display: flex;
+    flex-flow: column nowrap;
+    border-right: 2px solid #000000;
+    text-align: center;
+}
+
+.timetable-column {
+    flex-grow: 1;                       /* 1. Child Property: Tells columns to grow equally to fill container width */
+}
+
+.push-bottom {
+    align-self: center;                 /* 2. Child Property: Center aligns this specific cell item horizontally */
+    margin-top: auto;                   
+}
+
+
+
+.timetable-column:last-child {
+    border-right: none;
+}
+
+.cell {
+    padding: 12px 6px;
+    min-height: 55px;
+}
+
+.course-name {
+    font-weight: bold;
+    font-size: 14px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lecturer {
+    background-color: #f2b61a;          
+    font-weight: bold;
+    font-size: 13px;
+    border-top: 1px solid #000000;
+    border-bottom: 1px solid #000000;
+}
+
+.venue {
+    font-size: 13px;
+    padding-top: 10px;
+    height: 60px;
+}
